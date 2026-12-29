@@ -1,0 +1,55 @@
+Alright, so this is my spec for a Claude code plugin that I want to create. Here's the frustration that I'm trying to solve through a collection of skills. So a few months ago my wife and I moved to a new apartment and I've been doing a huge amount of DIY just to get things set up mounted, especially childproofing, anchoring stuff to the walls, that kind of thing. So. So one of the things I always wanted to do was organize our small hardware.
+
+So I picked up a 64 drawer parts bin and I just ordered another one. I firstly thought 64, there was no way I'd even fill it up. Then after a couple of weeks I was already out of drawers and doubling up on hardware. So there's a lot of different parts. I've also done a lot of computer assembly, repair, that kind of thing.
+
+So it's just all the different sizes quickly add up. Yet the most annoying thing I'm currently. So I got a second one. A second 64 bin just came today and one of the holes I drilled for the wall wobbled a bit, making the diameter 10 millimeters 1 centimeter. So now, now I need to go to the hardware store to buy a.
+
+A wide anchor, a wide nylon anchor, preferably a strong one. Duo power. So this is exactly what I'm trying to avoid because when you're trying to get work done and you know, finish off a project, these trips to the hardware store are very disruptive. I mean, I love going to the hardware store, but I don't want to have to do it when I'm trying to get something finished and before Ezra is finished daycare, which is why the hardware stuff is very stressful. We have to make sure that everything is properly cleaned, all screws are put back away, everything is done by the time he gets back.
+
+So it's a. It's a time crunch. So for that reason, my objective has been to not run into this situation, which I've mostly succeeded at so far with my initial orders. But it's been a bit scattergun. And a big frustration I have is matching nuts and bolts.
+
+So I'll frequently. I ordered a couple of kits from AliExpress. I figured that would be the quickest way to make sure all sizes were covered. Maybe I've gone through some faster than others, but matching them is just a real waste of time and I don't really have the patience to go through. To go through them.
+
+So what I want to do in the skills, the skills is basically skills for.
+
+So basically for What I realized for small parts is that nobody stocks or nobody can stock all small parts. There's just way too many permutations. But it's also easy to not have the specific things that you need. So what I'd like to do is to have a skill that goes something like well here, here's a few different skills. Firstly one connecting to my inventory system which says check for gaps.
+
+In other words, check the inventory. I should have, well might have my stock up to date. I have M4, M5, M6 washers. And the skill could there be. Well, I'd recommend adding M8, M10 to round out your, your stock.
+
+So basically that's kind of a gap finder. The second one is to what I'd love to do if I'm going into, if I'm placing an order from There's a big fastener distributor here called Galboreg or in you know, the U.S. wherever you, wherever you'd go to for this kind of stuff. McCormick master. And no one wants to order one size of washer at a time at least I don't. But I want to place one covering order every few months giving myself all the different sizes and all the different types.
+
+One thing I'm looking for at the moment is so I'm looking here at my collection. The reason I picked up the second parts box is I figured the parts box 1 parts bin 1 the first 64 unit bin would be kind of covering the basics. Concrete screws, a few different nuts, a few different machine screws, self drilling screws, self tapping screws, rivnuts.
+
+That's mostly what's in there. And then for the second one I'm going to use it for my audio thread adapters finally get those out of what they're in. I'm going to use it for my small screws for computer screws. Get them out of this little box here. I'm looking at it currently which are mostly kind of very, very small M3, M2 Chicago screws.
+
+So that's already going to take up 12 of the new of the new drawers. I'm probably going to get a third and a fourth and a fifth and a six over the course of my hopefully time. It's just we don't have enough space at the moment. So I'm constrained by. Constrained by how much wall space we have in our current rental.
+
+So for the moment I'm going to be trying to round out the collection with this second second grid. So what I'd be looking for what I realized I don't have is. Let's take.
+
+Yeah, I have my machine screws by size. So this is 66130 millimeters.
+
+And if I'm putting together a list of fasteners to. I think the reason it's so confusing is, is is this. I use the metric system so you can order by metric size. So I can order M6 and machine screw, self tapping screws and M6 different materials. You can all.
+
+But then that says nothing about the head. So you can also order by head head type. That's but the head and the.
+
+And the width say nothing about the length. So if you add up all those permutations, that's where it gets super confusing. So I'm never too sure when I'm doing it myself what's the best way to put together a bilus. And that's where I'd like these skills to kind of come in handy. For example, let's say my current collection is organized by self tapping screws by length.
+
+So I have like the really small stubby ones which I'm kind of short of at the moment, the longer ones. Now do I want to have a drawer of M8 or M10 self tapping screws and a couple of lengths like big chunky ones. I'm not sure exactly what the answer is to that question. So what I'd probably like is as in terms of skills, let's say I narrate my current hardware frustrations. Okay, I'm always short of those washers.
+
+I think that they're M5. Here's the outer diameter. Tell me what those are. I want some of those and some a few sizes of matching bolts for those. Number two I want to start using, I want to have a few hex head machine screws for heavy fixture mounting.
+
+Give me a few sizes of those. So that's kind of a needs based parts list. Here's the other idea that I have for a procurement skill for hardware.
+
+I have my parts drawer labeled. So I have like for example, yeah, machine screw 66 to 130 millimeters. It's a, you know, printed label, machine readable. What it could do to make this more efficient is take every few months photos of every drawer, 100, 200 photographs, whatever it is, upload those to Google Photos album and then the skill could be look at the latest stock, you know, level estimate, see what's short, add those to a purchase list and then it would give me a list. Now for the format for the list, probably the most useful thing for me would be a PDF with part needed meaning machine screw, 30 millimeters, quantity suggesting suggested quantity.
+
+And the other one could be writing back an estimated quantity level to the inventory system. So let's say it goes through those photographs and accounts and I don't know if that requires. I know there are specific models for counting. I don't, I'm not sure this is justified use case. I mean looking at the tax here, I don't know is that 200, 300, very hard to tell by eye.
+
+So just you know, ballpark estimate. But writing those back to the inventory then would be great. So the data isn't just kind of ephemeral. It gets written back to the inventory system so that we have a stock level and maybe even suggest a par level as well. But that's more advanced stuff.
+
+So those are kind of this collection of skills I'm looking for. It's basically, let's say I'm going to a fastener distributor, I walk in the door or I go to my local hardware store. I don't want to make three or four visits. Oh, I forgot that. Oh wait, I need some of these too.
+
+So I want to come with a single prepared list in my hand, a piece of paper if it's enough stuff and a salesperson can help pick the order. Brilliant. If not self service. But either way the list should be organized by, you know, as organized. The more organized the better.
+
+So if, if the buy list is screws, different sizes, put those in one section, then put the washers in one section so that if I'm literally physically walking through a hardware store, everything is like easy for me to see. Okay, I need 20 of these, 20 of these. And those are the collection of screws, basically. So in summary, a skill for hardware purchasing and inventory management for small parts fasteners and the like. Skills for taking a description of your projects or your stock levels and coming up with a buy list in PDF, maybe also one for doing that in CSV.
+
+One for checking against your inventory system for what's missing in your, in your collection. One for creating a buy list according to different things. Thread size, head type, fastener length. One for processing a batch of photographs, estimating a fill level and creating a buy list for based upon what appears to be low end stock or even or empty drawers for that matter. And yep, I think those would be, that's the collection of skills.

@@ -1,0 +1,17 @@
+{
+  "name": "small-hardware-procurement",
+  "version": "0.1.0",
+  "description": "Keep a home stock of screws, nuts, washers and anchors complete: find gaps, turn needs into exact parts, estimate drawer levels from photos, and print one organised buy list (PDF, CSV).",
+  "author": {"name": "Daniel Rosehill", "url": "https://github.com/danielrosehill"},
+  "repository": "https://github.com/danielrosehill/Small-Hardware-Procurement",
+  "license": "MIT",
+  "keywords": ["fasteners", "hardware", "procurement", "inventory", "diy", "buy-list"],
+  "userConfig": {
+    "data_dir": {
+      "type": "directory",
+      "title": "Data folder",
+      "description": "Your own settings for small-hardware-procurement. Leave empty to follow your default pattern (~/.config/plugin-data.env), else ~/.claude-user-data/small-hardware-procurement/",
+      "required": false
+    }
+  }
+}

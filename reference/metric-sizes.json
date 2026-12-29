@@ -1,0 +1,28 @@
+{
+  "units": "mm",
+  "checked": "2026-12-29",
+  "sources": {
+    "pitch, tap drill, clearance (ISO 273 medium), nut (ISO 4032)": "https://tolerlab.com/metric-thread-chart/",
+    "DIN 934 flats": "https://bomproof.ai/standard-parts/hex-nut-iso-4032",
+    "washer ISO 7089 (= DIN 125 A)": "https://www.westfieldfasteners.co.uk/Standards/Washer_ISO7089_M.html",
+    "large washer DIN 9021": "https://www.westfieldfasteners.co.uk/Standards/Washer-od3nom-M.html"
+  },
+  "fields": {
+    "nut_af": "nut width across flats, ISO 4032 (spanner size)",
+    "nut_af_din": "same, older DIN 934, only where it differs",
+    "nut_h": "maximum nut height, ISO 4032",
+    "washer": "ISO 7089 normal washer: [hole, outside diameter, thickness]",
+    "washer_large": "DIN 9021 large washer: [hole, outside diameter, thickness]; null = not in the standard"
+  },
+  "sizes": {
+    "M2":   {"pitch": 0.4,  "tap_drill": 1.6,  "clearance": 2.4,  "nut_af": 4,   "nut_h": 1.6,  "washer": [2.2, 5, 0.3],   "washer_large": null},
+    "M2.5": {"pitch": 0.45, "tap_drill": 2.05, "clearance": 2.9,  "nut_af": 5,   "nut_h": 2.0,  "washer": [2.7, 6, 0.5],   "washer_large": [2.7, 8, 0.8]},
+    "M3":   {"pitch": 0.5,  "tap_drill": 2.5,  "clearance": 3.4,  "nut_af": 5.5, "nut_h": 2.4,  "washer": [3.2, 7, 0.5],   "washer_large": [3.2, 9, 0.8]},
+    "M4":   {"pitch": 0.7,  "tap_drill": 3.3,  "clearance": 4.5,  "nut_af": 7,   "nut_h": 3.2,  "washer": [4.3, 9, 0.8],   "washer_large": [4.3, 12, 1]},
+    "M5":   {"pitch": 0.8,  "tap_drill": 4.2,  "clearance": 5.5,  "nut_af": 8,   "nut_h": 4.7,  "washer": [5.3, 10, 1],    "washer_large": [5.3, 15, 1.2]},
+    "M6":   {"pitch": 1.0,  "tap_drill": 5.0,  "clearance": 6.6,  "nut_af": 10,  "nut_h": 5.2,  "washer": [6.4, 12, 1.6],  "washer_large": [6.4, 18, 1.6]},
+    "M8":   {"pitch": 1.25, "tap_drill": 6.8,  "clearance": 9.0,  "nut_af": 13,  "nut_h": 6.8,  "washer": [8.4, 16, 1.6],  "washer_large": [8.4, 24, 2]},
+    "M10":  {"pitch": 1.5,  "tap_drill": 8.5,  "clearance": 11.0, "nut_af": 16,  "nut_af_din": 17, "nut_h": 8.4,  "washer": [10.5, 20, 2],   "washer_large": [10.5, 30, 2.5]},
+    "M12":  {"pitch": 1.75, "tap_drill": 10.2, "clearance": 13.5, "nut_af": 18,  "nut_af_din": 19, "nut_h": 10.8, "washer": [13, 24, 2.5],   "washer_large": [13, 37, 3]}
+  }
+}

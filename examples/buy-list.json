@@ -1,0 +1,15 @@
+{
+  "title": "Hardware buy list",
+  "date": "2026-12-29",
+  "store": "Example Fasteners",
+  "notes": "Zinc-plated steel unless the line says otherwise.",
+  "items": [
+    {"section": "Washers", "part": "Plain washer", "thread": "M10", "standard": "ISO 7089", "quantity": 50, "note": "Not in stock"},
+    {"section": "Washers", "part": "Plain washer", "thread": "M8", "standard": "ISO 7089", "quantity": 50, "note": "Not in stock"},
+    {"section": "Wall anchors", "part": "Nylon plug, universal", "thread": "10 mm", "length_mm": 50, "quantity": 10, "note": "Hole drilled oversize"},
+    {"section": "Machine screws and bolts", "part": "Machine screw", "thread": "M8", "length_mm": 40, "head": "hex head", "quantity": 20, "note": "Heavy fixtures"},
+    {"section": "Machine screws and bolts", "part": "Machine screw", "thread": "M6", "length_mm": 30, "head": "hex head", "quantity": 20, "note": "Drawer looks low"},
+    {"section": "Nuts", "part": "Hex nut", "thread": "M8", "standard": "ISO 4032", "quantity": 50, "note": "Matches the M8 screws"}
+  ],
+  "checks": ["Small washer, about 10 mm across: take the sample and confirm it is M5."]
+}

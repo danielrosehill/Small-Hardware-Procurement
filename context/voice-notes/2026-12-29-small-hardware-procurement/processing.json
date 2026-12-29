@@ -1,0 +1,41 @@
+{
+  "source": {
+    "drive_file_id": "1KGMXV45NkvNk1pXSobAKKdiO7aIAjZc6",
+    "drive_name": "2026_12_29_13_51_54.mp3",
+    "created": "2026-12-29T12:14:05Z",
+    "bytes": 11224626
+  },
+  "audio": {
+    "committed": "polished",
+    "polish": {
+      "chain": "sidon-modal+loudnorm",
+      "duration_before_s": 701.02,
+      "duration_after_s": 701.022042,
+      "lufs_before": -16.34,
+      "lufs_after": -16.84
+    }
+  },
+  "asr": {
+    "provider": "assemblyai",
+    "model": "universal",
+    "input": "original audio",
+    "transcript_id": "375c7716-5421-4737-b37b-4edfc022ba17",
+    "audio_duration_s": 702,
+    "word_boost": [
+      "Claude",
+      "procurement",
+      "SKU",
+      "datasheet",
+      "AliExpress",
+      "RFQ",
+      "BOM"
+    ]
+  },
+  "derived": [
+    "transcript-clean.md",
+    "README.md",
+    "CLAUDE.md",
+    "skills/"
+  ],
+  "processed": "2026-12-29"
+}

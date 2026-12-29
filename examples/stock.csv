@@ -1,0 +1,3 @@
+id,drawer,part,thread,length_mm,head,material,quantity,level,par,updated,source
+1,A1,Machine screw,M6,30,hex head,zinc-plated steel,15,low,40,2026-12-29,photo estimate
+2,A2,Plain washer,M6,,,zinc-plated steel,100,high,50,2026-12-29,counted
